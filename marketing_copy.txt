@@ -1,0 +1,16 @@
+HOOK: PoW anti-spam that ships inside your OSS newsletter tool, not next to it.
+
+SUBHEADLINE: For OSS newsletter and form-tool maintainers who want to ship anti-spam as a dependency, not ask every operator to deploy another service.
+
+VALUE_PROP:
+- A library you pull in, not a service your users run.
+- Signup-form adapters for Keila, Listmonk, and Mailcoach.
+- PoW difficulty tunable per route; no data leaves the operator's server.
+
+CTA: Read the integration guide
+SECONDARY_CTA: Star on GitHub
+
+OBJECTIONS:
+- "Altcha already does this." — Altcha ships as a widget plus server SDK; this ships as a single dependency inside your release, so operators add nothing to their stack.
+- "mCaptcha is already self-hostable." — mCaptcha is a separate service to run and monitor. This runs inside your tool's process, with the same uptime as the form it protects.
+- "Why trust a brand-new MVP?" — MIT license, no outbound calls, no vendor lock-in. Rip it out in one commit if it underperforms.

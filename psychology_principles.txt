@@ -1,0 +1,11 @@
+PRINCIPLE 1: Reciprocity
+  Why it fits: This audience is a small group of skeptical OSS maintainers allergic to marketing — they will only hand over an email + project URL (the test signal) if the page gives them real technical value first.
+  How to apply: Above the fold, ship a working embeddable PoW widget demo + a downloadable benchmark table (solve-time vs. bot-cost, per difficulty tier) with no gate; put the email field *below* it labeled "send me the full comparison of mCaptcha / Altcha / Friendly Captcha for Listmonk-class projects" — they've already received, so the ask feels balanced.
+
+PRINCIPLE 2: Social Proof (peer-specific, not numeric)
+  Why it fits: A "247 people joined" counter will repel this niche, but seeing the *exact* adjacent OSS projects they benchmark themselves against (Keila, Listmonk, Mailcoach, Formspree-alternatives) signals "this is built for your tribe" and is what makes a maintainer self-identify in the signup field.
+  How to apply: Directly under the H1, render a single line "Built with input from maintainers of [Keila logo] [Listmonk logo] [Mailcoach logo] — EU-hosted, GDPR-first" (only include logos of projects whose maintainers have actually engaged; if none yet, show the Ask HN thread screenshot with quoted maintainer replies instead of fabricating logos).
+
+PRINCIPLE 3: Curiosity Gap
+  Why it fits: The HN-origin audience opens links to learn a specific technical answer; a concrete unresolved number in the headline pulls them to the one CTA that resolves it, converting curiosity into the email submission we're testing for.
+  How to apply: Replace a generic headline with a specific unanswered question + partial reveal, e.g. "We made signup spam cost bots $0.03 each — without a single US CAPTCHA call. The PoW parameters that got us there →" where the arrow is the single email CTA and the full parameter table is delivered on submit.

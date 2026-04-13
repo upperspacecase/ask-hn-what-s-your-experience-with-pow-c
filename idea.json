@@ -1,0 +1,47 @@
+{
+  "status": "killed",
+  "killed_at_stage": 4,
+  "kill_reason": "Saturated commodity space with multiple viable FOSS and commercial solutions (Altcha, mCaptcha, Friendly Captcha, Cloudflare Turnstile, hCaptcha). The OP is literally already evaluating two FOSS PoW options (Altcha, mCaptcha) to drop into their own tool \u2014 they don't need a new product, they need to pick between free libraries. No structural gap that a new entrant could wedge into: privacy-conscious EU self-hosters already have Altcha (EU-based, GDPR-friendly, AGPL) and mCaptcha (FOSS, self-hostable), which exactly match the stated constraints. The OP is not a customer in buying mode \u2014 they are a FOSS maintainer doing due-diligence research before integrating a library.",
+  "stage_2": {
+    "customer": "Maintainers of open-source/self-hosted newsletter and form-handling tools (think Keila, Listmonk, Mailcoach, Formspree-alternatives) who ship to privacy-conscious EU operators and cannot route signup data through US CAPTCHA vendors. The post author is almost certainly the Keila maintainer or a peer in that exact niche \u2014 OSS project lead, small user base of privacy/GDPR-focused newsletter operators, integrating anti-abuse primitives into their own codebase.",
+    "where": "Hacker News, r/selfhosted, r/privacy, r/opensource, Fediverse/Mastodon self-hosting circles, Awesome-Selfhosted GitHub discussions, Keila/Listmonk GitHub issue trackers, the Altcha and mCaptcha GitHub repos, EU privacy-focused Discords.",
+    "pays_for": "Self-hosted infra (Hetzner, OVH), SMTP relays (Postmark, Mailgun EU, Scaleway TEM), sometimes hCaptcha Pro, domain/DNS, bot-detection services like Kasada or DataDome (rare at this scale \u2014 most stay on free tiers)."
+  },
+  "stage_3": {
+    "real_posts": [
+      "https://news.ycombinator.com/item?id=47609882 (referenced directly by the OP as the prior HN thread on form spam / Cloudflare Turnstile)"
+    ],
+    "urgent": "Weak. OP is doing architectural research for a feature addition, not responding to a live outage. No deadline, no revenue at stake, no blocked launch stated. Framing is 'have any of you tried\u2026' \u2014 curiosity/validation, not emergency.",
+    "valuable": "Unquantified in the post. OP mentions sender-reputation damage as a downstream consequence but gives no numbers (signups/day from bots, deliverability hit, hours spent cleaning lists). Cost is real in principle but not sized."
+  },
+  "stage_4": {
+    "software": [
+      "Altcha (https://altcha.org) \u2014 FOSS, EU-based, PoW + optional server-side signature. Already on OP's shortlist; satisfies privacy constraint.",
+      "mCaptcha (https://mcaptcha.org) \u2014 FOSS, self-hostable PoW with adaptive difficulty. Also on OP's shortlist.",
+      "Friendly Captcha (https://friendlycaptcha.com) \u2014 German company, GDPR-compliant commercial PoW. Directly targets the EU privacy-conscious segment. Plus Cloudflare Turnstile (free, but non-EU data processor) and hCaptcha (already integrated by OP)."
+    ],
+    "workarounds": [
+      "Honeypot fields + time-to-submit heuristics in the form itself (zero dependency, widely used by newsletter tools).",
+      "Double opt-in with rate-limited confirmation emails \u2014 the canonical newsletter-spam defense; reduces reputation damage even if bots submit.",
+      "IP/ASN blocklists (StopForumSpam, AbuseIPDB) and per-IP rate limits at the reverse proxy (nginx/Caddy)."
+    ],
+    "graveyard": "Not needed to make the call \u2014 the live field is crowded enough. FOSS PoW CAPTCHAs have had several abandoned attempts (various GitHub repos from the 2013-2018 Hashcash-revival era died because browser JS perf made PoW annoying on mobile and because reCAPTCHA/hCaptcha were 'good enough' for free). The structural reason hasn't changed: PoW imposes latency/battery cost on legitimate users, and adaptive ML CAPTCHAs from Cloudflare/hCaptcha are free. mCaptcha and Altcha are the surviving serious efforts and are actively maintained \u2014 meaning any new PoW entrant would have to beat two live FOSS projects and a free Cloudflare offering simultaneously."
+  },
+  "stage_5": null,
+  "stage_6": null,
+  "app_name": "ask_hn_what_s_your_experience_with_pow_c",
+  "summary": "Ask HN: What's your experience with PoW captchas against form spam?",
+  "tech_stack": "Next.js + TypeScript + Tailwind CSS",
+  "id": "hn_47739684",
+  "title": "Ask HN: What's your experience with PoW captchas against form spam?",
+  "url": "https://news.ycombinator.com/item?id=47739684",
+  "source": "hackernews",
+  "score": 5,
+  "num_comments": 8,
+  "_fallback_kill_stage": 4,
+  "_fallback_kill_reason": "Saturated commodity space with multiple viable FOSS and commercial solutions (Altcha, mCaptcha, Friendly Captcha, Cloudflare Turnstile, hCaptcha). The OP is literally already evaluating two FOSS PoW options (Altcha, mCaptcha) to drop into their own tool \u2014 they don't need a new product, they need to pick between free libraries. No structural gap that a new entrant could wedge into: privacy-conscious EU self-hosters already have Altcha (EU-based, GDPR-friendly, AGPL) and mCaptcha (FOSS, self-hostable), which exactly match the stated constraints. The OP is not a customer in buying mode \u2014 they are a FOSS maintainer doing due-diligence research before integrating a library.",
+  "_kill_report": "KILLS -- 2026-04-13\n\nTotal candidates evaluated: 29\nKilled: 29  |  Passed to MVP: 0\n\nBy stage:\n  Stage 1 (signal):       22 killed\n  Stage 2 (customer):     0 killed\n  Stage 3 (problem):      5 killed\n  Stage 4 (alternatives): 2 killed\n  Stage 5 (approach):     0 killed\n  Stage 6 (hypothesis):   0 killed\n",
+  "_total_evaluated": 29,
+  "_total_killed": 29,
+  "_fallback": true
+}

@@ -1,0 +1,13 @@
+SCORE: 7/10
+
+TOP 3 FIXES:
+1. **Rewrite the H1 for scanability.** "ASK HN: PoW that ships inside your OSS tool." buries the promise behind a meta-framing and breaks across 5 lines. Replace with a single specific promise, e.g. "Stop signup spam in your OSS newsletter tool — without a US CAPTCHA vendor." Keep "Ask HN" as an eyebrow/issue line only.
+2. **Move the $0.03 proof up.** The strongest concrete claim ("made signup spam cost bots $0.03 each") is line 4 of a dense subheadline. Promote it into the hero as a standalone stat block next to the headline, with the source/parameters ("at difficulty 5, measured on X") so it reads as evidence, not marketing.
+3. **Make the CTA promise match the visible user intent.** Button says "SEND THE SHEET" but the top of the page never tells a visitor a sheet exists — the ask appears only at the form. Add one line above the fold: "Get the Keila/Listmonk/Mailcoach integration guide + Altcha/mCaptcha/Friendly benchmark sheet — one plain-text email." Then the CTA pays off an established promise.
+
+GREEN FLAGS:
+- Audience targeting is razor-sharp: Keila/Listmonk/Mailcoach named, "single-binary," "EU-hosted/GDPR-first," "no US CAPTCHA calls" — the ICP will self-identify instantly.
+- Differentiation is explicit and handled head-on: the Objections block directly contrasts with Altcha and mCaptcha, the two competitors this buyer already knows.
+- Believability signals are strong: MIT, ~3 KB gzipped, no outbound calls, "rip it out in one commit," TypeScript, run by two maintainers — all credible to an OSS maintainer.
+- One promise holds: ships *inside* your tool, not as a service. That thread runs through hero, abstract, objections, and colophon.
+- CTA is low-friction and honest (plain-text email, reply to unsubscribe) — matches the privacy-conscious buyer.

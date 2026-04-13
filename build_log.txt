@@ -1,0 +1,11 @@
+Build passes, page renders (~50KB HTML), signup API returns `{ok:true}`.
+
+**What shipped** (in `ask_hn_what_s_your_experience_with_pow_c_20260413_2229/`):
+- Editorial landing page matching the mockup's cream-paper + massive black serif aesthetic (`app/page.tsx`) with masthead, ticker, vertical side rail, colophon footer.
+- Above the fold: curiosity-gap headline + working **live SHA-256 PoW demo** (`components/PowDemo.tsx`, `lib/pow.ts`) with tunable difficulty 2–8 and a cost-per-1K-signups table. Reciprocity: real technical value before the ask.
+- Peer-specific social proof: Keila / Listmonk / Mailcoach badges directly under the H1.
+- Email + project capture form **below** the demo (`components/SignupForm.tsx` → `/api/signup` edge route).
+- Objections block uses the three CMO replies verbatim.
+- CSS/SVG-only visuals (`components/PressArt.tsx`), no stock images, no emojis.
+
+Test signal: email + project submissions to `/api/signup` — currently logged (replace with your capture sink before shipping). Run `npm run dev`.
